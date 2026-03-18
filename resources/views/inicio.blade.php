@@ -18,10 +18,8 @@
     body{
         margin:0;
         font-family:"Roboto", sans-serif;
-        background:#f4f4f4;
         padding:0 ;
         justify-content:space-between;
-        color: #F9F6EE;
         width:100%;
         overflow-x:hidden;
     }
@@ -248,6 +246,54 @@
     </div>
 
 </section>
+
+<!--========================================================== -->
+                        <!--  servicios -->
+<!--========================================================== -->
+  
+<section class="w-100">
+    <h1>Nuestros sevicios</h1>
+    <div class="row w-75 mx-auto" id="servicios-fila-1">       
+        <div class="col-lg-6 col-md-12 col-sm-12 d-flex justify-content-start my-5 icono-wrap">
+            <img src="./imgenes/sede.png" alt="desarrollo"   width="180" height="160">
+
+            <div>
+                <h3 class="fs-5 mt-4 px-4 pb-1">Nuestras sedes</h3>
+                <p class="px-4">contaos 12 puntos de dispencaion en Departemto Cauca</p>
+            </div>
+
+        </div>
+
+        <div class="col-lg-6 col-md-12 col-sm-12 d-flex justify-content-start  my-5 icono-wrap">
+            <img src="./imgenes/sede.png" alt="concepto" width="180" height="160">
+
+            <div>
+                <h3 class="fs-5 mt-4 px-4 pb-1 icono-wrap">Pqrs</h3>
+                <p class="px-4">aqui podras radicar tu solicitd felicitacion</p>
+            </div>
+        </div>   
+    </div>
+    
+    <div class="row w-75 mx-auto mb-5" id="servicios-fila-2">       
+        <div class="col-lg-6 col-md-12 col-sm-12 d-flex justify-content-start  my-5 icono-wrap">
+            <img src="./imgenes/sede.png" alt="comunicaciones" width="180" height="160">
+
+            <div>
+                <h3 class="fs-5 mt-4 px-4 pb-1">Agenda turno</h3>
+                <p class="px-4">Reserva tu turno.</p>
+            </div>
+        </div>
+
+        <div class="col-lg-6 col-md-12 col-sm-12 d-flex justify-content-start my-5 icono-wrap">
+            <img src="./imgenes/sede.png" alt="seo" width="180" height="160" >
+
+            <div>
+                <h3 class="fs-5 mt-4 px-4 pb-1">Nuestros Contactos</h3>
+                <p class="px-4">Analizamos la eficiencia y optimizamos los sitios WEB</p>
+            </div>
+        </div>   
+    </div>
+  </section>
 
 
 
